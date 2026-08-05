@@ -1,0 +1,6 @@
+{
+  "name": "BioSystem Pro",
+  "description": "Painel administrativo com login, gestor de links e catálogo híbrido para bios e studios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BioSystem Pro | SaaS Edition</title>
+    <script type="text/javascript">
+      // GitHub Pages SPA fallback - redirect to main index.html preserving route parameters
+      var l = window.location;
+      var repoName = '/CONTINENTAL-MKT';
+      if (l.pathname.startsWith(repoName)) {
+        var path = l.pathname.slice(repoName.length);
+        l.replace(
+          l.protocol + '//' + l.hostname + (l.port ? ':' + l.port : '') +
+          repoName + '/?' + (path ? 'p=' + encodeURIComponent(path) : '') +
+          (l.search ? '&' + l.search.slice(1) : '') +
+          l.hash
+        );
+      } else {
+        l.replace(
+          l.protocol + '//' + l.hostname + (l.port ? ':' + l.port : '') +
+          '/?' + (l.search ? l.search.slice(1) : '') +
+          l.hash
+        );
+      }
+    </script>
+  </head>
+  <body>
+  </body>
+</html>
